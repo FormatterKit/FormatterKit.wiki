@@ -3,7 +3,6 @@
 ```sh
 $ edit FormatterKit.podspec
 # set the new version to 0.0.1
-# set the new tag to 0.0.1
 $ pod lib lint
 
 $ git add FormatterKit.podspec && git commit -m "Release 0.0.1."
